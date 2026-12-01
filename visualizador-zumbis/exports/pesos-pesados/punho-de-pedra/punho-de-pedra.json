@@ -1,0 +1,459 @@
+{
+  "id": "punho-de-pedra",
+  "name": "Punho de Pedra",
+  "gameId": "stonefist",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/punho-de-pedra",
+  "description": "Um braço mutante de rocha muito maior que o outro; cabeça pequena de testa pesada, crista e presas.",
+  "clothing": "Mutante sem camisa: tronco nu assimétrico, calça de moletom preta.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "spritesheet": "punho-de-pedra.png",
+  "sheet": {
+    "width": 2048,
+    "height": 1536,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "layout": "linhas = animações (na ordem de animationOrder); colunas = quadros"
+  },
+  "animationOrder": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt",
+    "death",
+    "special"
+  ],
+  "animations": {
+    "idle": {
+      "label": "Parada (idle)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 2.4,
+      "frameDuration": 0.3,
+      "loop": true,
+      "description": "Respira pesado; o punho gigante balança e as rachaduras brilham."
+    },
+    "walk": {
+      "label": "Andar (walk)",
+      "row": 1,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.4,
+      "frameDuration": 0.175,
+      "loop": true,
+      "description": "Passos lentos, o peso do braço gigante inclina o corpo."
+    },
+    "attack": {
+      "label": "Ataque (attack)",
+      "row": 2,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 0.95,
+      "frameDuration": 0.1187,
+      "loop": false,
+      "description": "Gancho horizontal com o braço de pedra."
+    },
+    "hurt": {
+      "label": "Dano (hurt)",
+      "row": 3,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 0.5,
+      "frameDuration": 0.0625,
+      "loop": false,
+      "description": "Reação ao receber um golpe: flash branco e recuo."
+    },
+    "death": {
+      "label": "Morte (death)",
+      "row": 4,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.8,
+      "frameDuration": 0.225,
+      "loop": false,
+      "description": "Colapso e fade do corpo; a mancha de sangue (asset separado) permanece no chão."
+    },
+    "special": {
+      "label": "Soco no chão (special)",
+      "row": 5,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 1280,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 3,
+      "frameDuration": 0.375,
+      "loop": false,
+      "description": "Ergue o punho de pedra, desce com tudo no chão e o impacto (efeito separado) se expande por uma área ampla, balançando os alvos próximos."
+    }
+  },
+  "unavailable": {
+    "run": "O Punho de Pedra não possui corrida."
+  },
+  "notes": "Spritesheet contém somente o corpo. Efeitos, projéteis e criaturas estão em assets/."
+}

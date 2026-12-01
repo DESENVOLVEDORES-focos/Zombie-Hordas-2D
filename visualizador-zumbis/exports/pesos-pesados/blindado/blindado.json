@@ -1,0 +1,390 @@
+{
+  "id": "blindado",
+  "name": "Blindado (Juggernaut)",
+  "gameId": "juggernaut",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/blindado",
+  "description": "Armadura pesada de placas sobrepostas, ombreiras enormes e capacete com viseira brilhante em fenda.",
+  "clothing": "SWAT em armadura de assalto: placas cinza-chumbo, faixas amarelas nas costas, manoplas blindadas.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "spritesheet": "blindado.png",
+  "sheet": {
+    "width": 2048,
+    "height": 1280,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "layout": "linhas = animações (na ordem de animationOrder); colunas = quadros"
+  },
+  "animationOrder": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt",
+    "death"
+  ],
+  "animations": {
+    "idle": {
+      "label": "Parada (idle)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 2.6,
+      "frameDuration": 0.325,
+      "loop": true,
+      "description": "Postura imóvel; a viseira pulsa em vermelho."
+    },
+    "walk": {
+      "label": "Andar (walk)",
+      "row": 1,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.5,
+      "frameDuration": 0.1875,
+      "loop": true,
+      "description": "Passo metálico e pesado."
+    },
+    "attack": {
+      "label": "Ataque (attack)",
+      "row": 2,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1,
+      "frameDuration": 0.125,
+      "loop": false,
+      "description": "Soco blindado com as manoplas."
+    },
+    "hurt": {
+      "label": "Dano (hurt)",
+      "row": 3,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.1,
+      "frameDuration": 0.1375,
+      "loop": false,
+      "description": "Reação à armadura: três impactos seguidos. As placas deslocam, a viseira pisca e faíscas de ricochete (efeito separado) saem de cada ponto atingido."
+    },
+    "death": {
+      "label": "Morte (death)",
+      "row": 4,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 1024,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.8,
+      "frameDuration": 0.225,
+      "loop": false,
+      "description": "Colapso e fade do corpo; a mancha de sangue (asset separado) permanece no chão."
+    }
+  },
+  "unavailable": {
+    "run": "O Blindado não possui corrida.",
+    "special": "O Blindado não possui habilidade especial (destaque: armadura e reação a impactos)."
+  },
+  "notes": "Spritesheet contém somente o corpo. Efeitos, projéteis e criaturas estão em assets/."
+}

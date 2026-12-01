@@ -1,0 +1,136 @@
+{
+  "id": "curandeiro",
+  "name": "Curandeiro",
+  "gameId": "healer",
+  "category": "suporte-e-invocacao",
+  "categoryLabel": "Controle e suporte — Suporte e invocação",
+  "folder": "controle-e-suporte/suporte-e-invocacao/curandeiro",
+  "description": "Aparência de suporte: touca cirúrgica, máscara pendurada, olhos verdes suaves e uma cruz luminosa verde nas costas.",
+  "clothing": "Médico/paramédico: jaleco branco com costura, estetoscópio, luvas azul-turquesa, seringa na mão.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#9bb89a",
+    "coat": "#e8ece6",
+    "scrubs": "#4fa896",
+    "cross": "#46e08a",
+    "cap": "#2e7d6a",
+    "mask": "#bfe3e8",
+    "eye": "#8affc0",
+    "steth": "#2a2f36",
+    "syringe": "#cfe9f0",
+    "liquid": "#46e08a",
+    "glove": "#a8e0d8"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/curandeiro.png",
+    "metadata": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/curandeiro.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Curandeiro não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Cura em área (special)",
+      "frames": 8,
+      "duration": 3.4,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "heal-aura",
+      "kind": "effect",
+      "label": "Aura de cura",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/heal-aura.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/heal-aura.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/heal-aura.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "heal-sparkle",
+      "kind": "effect",
+      "label": "Brilho de cura sobre o aliado",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/heal-sparkle.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/heal-sparkle.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/heal-sparkle.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/curandeiro/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

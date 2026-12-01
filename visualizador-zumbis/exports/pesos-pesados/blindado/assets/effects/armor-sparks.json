@@ -1,0 +1,96 @@
+{
+  "id": "armor-sparks",
+  "kind": "effect",
+  "label": "Faíscas de impacto na armadura",
+  "description": "Clarão de impacto + anel + faíscas em leque. params.dir = ângulo do ricochete.",
+  "width": 1536,
+  "height": 192,
+  "frameWidth": 192,
+  "frameHeight": 192,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 96,
+    "y": 96
+  },
+  "cellUnits": {
+    "w": 48,
+    "h": 48
+  },
+  "originUnits": {
+    "x": 24,
+    "y": 24
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Faíscas de impacto na armadura",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1152,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1344,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        }
+      ],
+      "duration": 0.45,
+      "frameDuration": 0.0563,
+      "loop": false
+    }
+  },
+  "spritesheet": "armor-sparks.png",
+  "owner": "blindado"
+}

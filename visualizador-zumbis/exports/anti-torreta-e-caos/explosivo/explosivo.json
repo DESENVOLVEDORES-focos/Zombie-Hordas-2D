@@ -1,0 +1,321 @@
+{
+  "id": "explosivo",
+  "name": "Explosivo",
+  "gameId": "explosive",
+  "category": "anti-torreta-e-caos",
+  "categoryLabel": "Anti-torreta e caos",
+  "folder": "anti-torreta-e-caos/explosivo",
+  "description": "Corpo inchado e instável, com rachaduras incandescentes e cabeça pequena de olhos esbugalhados.",
+  "clothing": "Trabalhador: macacão laranja esticado ao limite, botões prestes a saltar.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "spritesheet": "explosivo.png",
+  "sheet": {
+    "width": 2048,
+    "height": 1024,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "layout": "linhas = animações (na ordem de animationOrder); colunas = quadros"
+  },
+  "animationOrder": [
+    "idle",
+    "walk",
+    "hurt",
+    "special"
+  ],
+  "animations": {
+    "idle": {
+      "label": "Parada (idle)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 0,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.8,
+      "frameDuration": 0.225,
+      "loop": true,
+      "description": "Respira com dificuldade; rachaduras piscam fraco."
+    },
+    "walk": {
+      "label": "Andar (walk)",
+      "row": 1,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 256,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 1.3,
+      "frameDuration": 0.1625,
+      "loop": true,
+      "description": "Passos pesados e instáveis."
+    },
+    "hurt": {
+      "label": "Dano (hurt)",
+      "row": 2,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 512,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 0.5,
+      "frameDuration": 0.0625,
+      "loop": false,
+      "description": "Reação ao receber um golpe: flash branco e recuo."
+    },
+    "special": {
+      "label": "Explosão (special — causa a morte)",
+      "row": 3,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 256,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 512,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 768,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1024,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1280,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1536,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "x": 1792,
+          "y": 768,
+          "w": 256,
+          "h": 256
+        }
+      ],
+      "duration": 2.6,
+      "frameDuration": 0.325,
+      "loop": false,
+      "description": "Incha, as rachaduras ficam incandescentes e o corpo estoura. A explosão é a própria morte: não existe animação de morte separada. Fica uma mancha de sangue (asset separado)."
+    }
+  },
+  "unavailable": {
+    "run": "O Explosivo não possui corrida.",
+    "attack": "O Explosivo não ataca de outra forma: sua habilidade é a própria explosão (special).",
+    "death": "Sem animação de morte separada: a explosão (special) é a morte."
+  },
+  "notes": "Spritesheet contém somente o corpo. Efeitos, projéteis e criaturas estão em assets/."
+}

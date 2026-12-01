@@ -1,0 +1,260 @@
+{
+  "id": "egg",
+  "kind": "creature",
+  "label": "Ovo do Incubador",
+  "description": "Ovo que é liberado, racha e eclode completamente; o filhote sai e vira personagem independente.",
+  "width": 1920,
+  "height": 480,
+  "frameWidth": 160,
+  "frameHeight": 160,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 80,
+    "y": 80
+  },
+  "cellUnits": {
+    "w": 40,
+    "h": 40
+  },
+  "originUnits": {
+    "x": 20,
+    "y": 20
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "idle": {
+      "label": "Parado (balança)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 160,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 320,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 640,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 800,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1120,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        }
+      ],
+      "duration": 1.2,
+      "frameDuration": 0.15,
+      "loop": true
+    },
+    "release": {
+      "label": "Liberado (arco e pouso)",
+      "row": 1,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 160,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 320,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 480,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 640,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 800,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 960,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1120,
+          "y": 160,
+          "w": 160,
+          "h": 160
+        }
+      ],
+      "duration": 0.8,
+      "frameDuration": 0.1,
+      "loop": false
+    },
+    "hatch": {
+      "label": "Eclosão (completa)",
+      "row": 2,
+      "frames": 12,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 160,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 320,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 480,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 640,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 800,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 960,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1120,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1280,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1440,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1600,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1760,
+          "y": 320,
+          "w": 160,
+          "h": 160
+        }
+      ],
+      "duration": 2.2,
+      "frameDuration": 0.1833,
+      "loop": false
+    }
+  },
+  "spritesheet": "egg.png",
+  "owner": "incubador"
+}

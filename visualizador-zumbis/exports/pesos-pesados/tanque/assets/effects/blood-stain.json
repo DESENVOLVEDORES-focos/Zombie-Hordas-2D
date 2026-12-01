@@ -1,0 +1,82 @@
+{
+  "id": "blood-stain",
+  "kind": "effect",
+  "label": "Mancha de sangue",
+  "description": "Mancha deixada no chão após a morte. Independente do corpo: permanece depois que ele desaparece.",
+  "width": 2112,
+  "height": 352,
+  "frameWidth": 352,
+  "frameHeight": 352,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 176,
+    "y": 176
+  },
+  "cellUnits": {
+    "w": 88,
+    "h": 88
+  },
+  "originUnits": {
+    "x": 44,
+    "y": 44
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Mancha de sangue",
+      "row": 0,
+      "frames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 352,
+          "h": 352
+        },
+        {
+          "x": 352,
+          "y": 0,
+          "w": 352,
+          "h": 352
+        },
+        {
+          "x": 704,
+          "y": 0,
+          "w": 352,
+          "h": 352
+        },
+        {
+          "x": 1056,
+          "y": 0,
+          "w": 352,
+          "h": 352
+        },
+        {
+          "x": 1408,
+          "y": 0,
+          "w": 352,
+          "h": 352
+        },
+        {
+          "x": 1760,
+          "y": 0,
+          "w": 352,
+          "h": 352
+        }
+      ],
+      "duration": 0.9,
+      "frameDuration": 0.15,
+      "loop": false
+    }
+  },
+  "spritesheet": "blood-stain.png",
+  "owner": "tanque"
+}

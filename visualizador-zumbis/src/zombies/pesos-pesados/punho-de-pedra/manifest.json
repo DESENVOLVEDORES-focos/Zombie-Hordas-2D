@@ -1,0 +1,125 @@
+{
+  "id": "punho-de-pedra",
+  "name": "Punho de Pedra",
+  "gameId": "stonefist",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/punho-de-pedra",
+  "description": "Um braço mutante de rocha muito maior que o outro; cabeça pequena de testa pesada, crista e presas.",
+  "clothing": "Mutante sem camisa: tronco nu assimétrico, calça de moletom preta.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#a08a74",
+    "rock": "#7a7468",
+    "rockDark": "#4f4a42",
+    "rockLight": "#a8a294",
+    "glow": "#ffb347",
+    "pants": "#3a3a3e",
+    "hair": "#1f1a16",
+    "eye": "#e8c070",
+    "mouth": "#2a1a14",
+    "tusk": "#efe6cc",
+    "brow": "#3a2a22"
+  },
+  "exports": {
+    "spritesheet": "exports/pesos-pesados/punho-de-pedra/punho-de-pedra.png",
+    "metadata": "exports/pesos-pesados/punho-de-pedra/punho-de-pedra.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.4,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Punho de Pedra não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.95,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Soco no chão (special)",
+      "frames": 8,
+      "duration": 3,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "ground-impact",
+      "kind": "effect",
+      "label": "Impacto no chão (área ampla)",
+      "source": "src/zombies/pesos-pesados/punho-de-pedra/assets/effects/ground-impact.js",
+      "spritesheet": "exports/pesos-pesados/punho-de-pedra/assets/effects/ground-impact.png",
+      "metadata": "exports/pesos-pesados/punho-de-pedra/assets/effects/ground-impact.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/pesos-pesados/punho-de-pedra/assets/effects/blood-stain.js",
+      "spritesheet": "exports/pesos-pesados/punho-de-pedra/assets/effects/blood-stain.png",
+      "metadata": "exports/pesos-pesados/punho-de-pedra/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

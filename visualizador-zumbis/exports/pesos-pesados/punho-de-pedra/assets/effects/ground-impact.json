@@ -1,0 +1,124 @@
+{
+  "id": "ground-impact",
+  "kind": "effect",
+  "label": "Impacto no chão (área ampla)",
+  "description": "Anéis de choque, rachaduras radiais, poeira e pedras. Cobre uma área larga.",
+  "width": 5760,
+  "height": 480,
+  "frameWidth": 480,
+  "frameHeight": 480,
+  "pixelsPerUnit": 3,
+  "originPx": {
+    "x": 240,
+    "y": 240
+  },
+  "cellUnits": {
+    "w": 160,
+    "h": 160
+  },
+  "originUnits": {
+    "x": 80,
+    "y": 80
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Impacto no chão (área ampla)",
+      "row": 0,
+      "frames": 12,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1440,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1920,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2880,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3360,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3840,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 4320,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 4800,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 5280,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        }
+      ],
+      "duration": 1.1,
+      "frameDuration": 0.0917,
+      "loop": false
+    }
+  },
+  "spritesheet": "ground-impact.png",
+  "owner": "punho-de-pedra"
+}

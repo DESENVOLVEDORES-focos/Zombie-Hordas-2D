@@ -1,0 +1,96 @@
+{
+  "id": "flame-trail",
+  "kind": "effect",
+  "label": "Rastro de chamas",
+  "description": "Um trecho de chão em chamas; várias cópias formam o rastro. params.life = 1 (aceso) -> 0 (apagado).",
+  "width": 896,
+  "height": 112,
+  "frameWidth": 112,
+  "frameHeight": 112,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 56,
+    "y": 56
+  },
+  "cellUnits": {
+    "w": 28,
+    "h": 28
+  },
+  "originUnits": {
+    "x": 14,
+    "y": 14
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Rastro de chamas",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 112,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 224,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 336,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 448,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 560,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 672,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        },
+        {
+          "x": 784,
+          "y": 0,
+          "w": 112,
+          "h": 112
+        }
+      ],
+      "duration": 0.6,
+      "frameDuration": 0.075,
+      "loop": true
+    }
+  },
+  "spritesheet": "flame-trail.png",
+  "owner": "incendiario"
+}

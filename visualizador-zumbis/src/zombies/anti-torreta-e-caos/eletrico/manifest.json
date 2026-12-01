@@ -1,0 +1,138 @@
+{
+  "id": "eletrico",
+  "name": "Elétrico (EMP)",
+  "gameId": "emp",
+  "category": "anti-torreta-e-caos",
+  "categoryLabel": "Anti-torreta e caos",
+  "folder": "anti-torreta-e-caos/eletrico",
+  "description": "Bobinas de cobre nos ombros soltando arcos, cabelo arrepiado, olhos ciano e dentes cerrados.",
+  "clothing": "Eletricista/técnico: macacão azul, colete amarelo refletivo, capacete com lanterna, luvas isolantes laranja.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#9aa58a",
+    "coverall": "#2c4a78",
+    "vest": "#d9d12a",
+    "vestStripe": "#e8e8e8",
+    "hat": "#f2c418",
+    "hatDark": "#b8920e",
+    "lamp": "#fff6c0",
+    "coil": "#b8731f",
+    "coilGlow": "#7fe9ff",
+    "eye": "#7fe9ff",
+    "mouth": "#1a1020",
+    "glove": "#d9622b",
+    "hair": "#2a2a30"
+  },
+  "exports": {
+    "spritesheet": "exports/anti-torreta-e-caos/eletrico/eletrico.png",
+    "metadata": "exports/anti-torreta-e-caos/eletrico/eletrico.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Elétrico não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.7,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Pulso EMP + arcos (special)",
+      "frames": 8,
+      "duration": 3.6,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "emp-pulse",
+      "kind": "effect",
+      "label": "Pulso EMP",
+      "source": "src/zombies/anti-torreta-e-caos/eletrico/assets/effects/emp-pulse.js",
+      "spritesheet": "exports/anti-torreta-e-caos/eletrico/assets/effects/emp-pulse.png",
+      "metadata": "exports/anti-torreta-e-caos/eletrico/assets/effects/emp-pulse.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "electric-arc",
+      "kind": "effect",
+      "label": "Arco elétrico",
+      "source": "src/zombies/anti-torreta-e-caos/eletrico/assets/effects/electric-arc.js",
+      "spritesheet": "exports/anti-torreta-e-caos/eletrico/assets/effects/electric-arc.png",
+      "metadata": "exports/anti-torreta-e-caos/eletrico/assets/effects/electric-arc.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/anti-torreta-e-caos/eletrico/assets/effects/blood-stain.js",
+      "spritesheet": "exports/anti-torreta-e-caos/eletrico/assets/effects/blood-stain.png",
+      "metadata": "exports/anti-torreta-e-caos/eletrico/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

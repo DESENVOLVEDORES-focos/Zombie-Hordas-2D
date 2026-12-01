@@ -1,0 +1,123 @@
+{
+  "id": "kamikaze",
+  "name": "Kamikaze (Velocista Bomba)",
+  "gameId": "kamikaze",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/kamikaze",
+  "description": "Magro, com tanque explosivo vermelho visível nas costas; cabeça careca costurada e grito escancarado.",
+  "clothing": "Civil: camiseta cáqui suja, alças de couro prendendo o tanque, detonador na mão.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#a3ad8a",
+    "tee": "#7b6f4f",
+    "strap": "#2b2b2b",
+    "tank": "#c0392b",
+    "band": "#f2e9d0",
+    "hazard": "#f1c40f",
+    "metal": "#8d949c",
+    "eye": "#fdfdf2",
+    "pupil": "#d12a2a",
+    "mouth": "#240a0a",
+    "stitch": "#241a1a",
+    "fuse": "#ff9a1f"
+  },
+  "exports": {
+    "spritesheet": "exports/base-e-pressao/kamikaze/kamikaze.png",
+    "metadata": "exports/base-e-pressao/kamikaze/kamikaze.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 0.75,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": true,
+      "label": "Correr (run)",
+      "frames": 8,
+      "duration": 0.45,
+      "loop": true
+    },
+    {
+      "id": "attack",
+      "available": false,
+      "reason": "O Kamikaze não ataca de outra forma: seu \"ataque\" é explodir (veja special)."
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": false,
+      "reason": "Sem animação de morte separada: a explosão (special) é a animação final."
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Explosão (special — animação final)",
+      "frames": 8,
+      "duration": 2,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "explosion",
+      "kind": "effect",
+      "label": "Explosão do Kamikaze",
+      "source": "src/zombies/base-e-pressao/kamikaze/assets/effects/explosion.js",
+      "spritesheet": "exports/base-e-pressao/kamikaze/assets/effects/explosion.png",
+      "metadata": "exports/base-e-pressao/kamikaze/assets/effects/explosion.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/base-e-pressao/kamikaze/assets/effects/blood-stain.js",
+      "spritesheet": "exports/base-e-pressao/kamikaze/assets/effects/blood-stain.png",
+      "metadata": "exports/base-e-pressao/kamikaze/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

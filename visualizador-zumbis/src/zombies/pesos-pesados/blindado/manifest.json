@@ -1,0 +1,121 @@
+{
+  "id": "blindado",
+  "name": "Blindado (Juggernaut)",
+  "gameId": "juggernaut",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/blindado",
+  "description": "Armadura pesada de placas sobrepostas, ombreiras enormes e capacete com viseira brilhante em fenda.",
+  "clothing": "SWAT em armadura de assalto: placas cinza-chumbo, faixas amarelas nas costas, manoplas blindadas.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "armor": "#2b3038",
+    "armorMid": "#3a4350",
+    "plate": "#4a525e",
+    "plateLight": "#6a7684",
+    "visor": "#ff5a3a",
+    "visorDark": "#0d0f12",
+    "trim": "#d9c43a",
+    "skin": "#8a9480",
+    "strap": "#1a1c20",
+    "rivet": "#9aa6b4"
+  },
+  "exports": {
+    "spritesheet": "exports/pesos-pesados/blindado/blindado.png",
+    "metadata": "exports/pesos-pesados/blindado/blindado.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.5,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Blindado não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 1,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": false,
+      "reason": "O Blindado não possui habilidade especial (destaque: armadura e reação a impactos)."
+    }
+  ],
+  "assets": [
+    {
+      "id": "armor-sparks",
+      "kind": "effect",
+      "label": "Faíscas de impacto na armadura",
+      "source": "src/zombies/pesos-pesados/blindado/assets/effects/armor-sparks.js",
+      "spritesheet": "exports/pesos-pesados/blindado/assets/effects/armor-sparks.png",
+      "metadata": "exports/pesos-pesados/blindado/assets/effects/armor-sparks.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/pesos-pesados/blindado/assets/effects/blood-stain.js",
+      "spritesheet": "exports/pesos-pesados/blindado/assets/effects/blood-stain.png",
+      "metadata": "exports/pesos-pesados/blindado/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

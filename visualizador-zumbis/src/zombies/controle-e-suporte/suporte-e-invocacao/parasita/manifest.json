@@ -1,0 +1,139 @@
+{
+  "id": "parasita",
+  "name": "Parasita (Ninho)",
+  "gameId": "nest",
+  "category": "suporte-e-invocacao",
+  "categoryLabel": "Controle e suporte — Suporte e invocação",
+  "folder": "controle-e-suporte/suporte-e-invocacao/parasita",
+  "description": "Costas viradas em ninho rosado cheio de buracos com minhocas; crânio rachado, óculos quebrado e vermes na órbita e na boca.",
+  "clothing": "Cientista: jaleco branco manchado de verde, crachá azul, óculos.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#9aa88a",
+    "coat": "#d6d8cf",
+    "coatStain": "#8a9a5a",
+    "sac": "#c98a8a",
+    "sacDark": "#8a4a4a",
+    "worm": "#e0a58f",
+    "hole": "#3a1a1a",
+    "hair": "#5a5248",
+    "eye": "#e8e6c8",
+    "glasses": "#9fc4d0",
+    "mouth": "#2a1214",
+    "badge": "#7aa0c8"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/parasita/parasita.png",
+    "metadata": "exports/controle-e-suporte/suporte-e-invocacao/parasita/parasita.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Parasita não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Liberar minhocas (special)",
+      "frames": 8,
+      "duration": 4.2,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "parasite-worm",
+      "kind": "creature",
+      "label": "Minhoca do Parasita (personagem independente)",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/parasita/assets/creatures/parasite-worm.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/parasita/assets/creatures/parasite-worm.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/parasita/assets/creatures/parasite-worm.json",
+      "animations": [
+        "walk",
+        "attack",
+        "emerge"
+      ]
+    },
+    {
+      "id": "nest-burst",
+      "kind": "effect",
+      "label": "Estouro do ninho",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/parasita/assets/effects/nest-burst.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/parasita/assets/effects/nest-burst.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/parasita/assets/effects/nest-burst.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/parasita/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/parasita/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/parasita/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

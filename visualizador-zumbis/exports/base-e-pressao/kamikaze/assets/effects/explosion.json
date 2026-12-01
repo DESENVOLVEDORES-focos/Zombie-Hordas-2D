@@ -1,0 +1,110 @@
+{
+  "id": "explosion",
+  "kind": "effect",
+  "label": "Explosão do Kamikaze",
+  "description": "Clarão, bola de fogo, onda de choque, estilhaços do tanque e marca de queimado no chão.",
+  "width": 4480,
+  "height": 448,
+  "frameWidth": 448,
+  "frameHeight": 448,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 224,
+    "y": 224
+  },
+  "cellUnits": {
+    "w": 112,
+    "h": 112
+  },
+  "originUnits": {
+    "x": 56,
+    "y": 56
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Explosão do Kamikaze",
+      "row": 0,
+      "frames": 10,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 448,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 896,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 1344,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 1792,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 2240,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 2688,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 3136,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 3584,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        },
+        {
+          "x": 4032,
+          "y": 0,
+          "w": 448,
+          "h": 448
+        }
+      ],
+      "duration": 0.9,
+      "frameDuration": 0.09,
+      "loop": false
+    }
+  },
+  "spritesheet": "explosion.png",
+  "owner": "kamikaze"
+}

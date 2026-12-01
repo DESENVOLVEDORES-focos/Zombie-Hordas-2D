@@ -1,0 +1,110 @@
+{
+  "id": "impact-burst",
+  "kind": "effect",
+  "label": "Impacto da investida",
+  "description": "Clarão, anel de choque, raios e fragmentos no ponto onde o aríete bate.",
+  "width": 3200,
+  "height": 320,
+  "frameWidth": 320,
+  "frameHeight": 320,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 160,
+    "y": 160
+  },
+  "cellUnits": {
+    "w": 80,
+    "h": 80
+  },
+  "originUnits": {
+    "x": 40,
+    "y": 40
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Impacto da investida",
+      "row": 0,
+      "frames": 10,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 320,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 640,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 1280,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 1600,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 1920,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 2240,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 2560,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        },
+        {
+          "x": 2880,
+          "y": 0,
+          "w": 320,
+          "h": 320
+        }
+      ],
+      "duration": 0.6,
+      "frameDuration": 0.06,
+      "loop": false
+    }
+  },
+  "spritesheet": "impact-burst.png",
+  "owner": "carregador"
+}

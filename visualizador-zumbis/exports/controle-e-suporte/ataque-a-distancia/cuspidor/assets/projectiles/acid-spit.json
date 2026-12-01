@@ -1,0 +1,82 @@
+{
+  "id": "acid-spit",
+  "kind": "projectile",
+  "label": "Cuspe ácido (ataque)",
+  "description": "Gota alongada de ácido que voa em linha reta. Apenas visual.",
+  "width": 816,
+  "height": 80,
+  "frameWidth": 136,
+  "frameHeight": 80,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 88,
+    "y": 40
+  },
+  "cellUnits": {
+    "w": 34,
+    "h": 20
+  },
+  "originUnits": {
+    "x": 22,
+    "y": 10
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Cuspe ácido (ataque)",
+      "row": 0,
+      "frames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 136,
+          "h": 80
+        },
+        {
+          "x": 136,
+          "y": 0,
+          "w": 136,
+          "h": 80
+        },
+        {
+          "x": 272,
+          "y": 0,
+          "w": 136,
+          "h": 80
+        },
+        {
+          "x": 408,
+          "y": 0,
+          "w": 136,
+          "h": 80
+        },
+        {
+          "x": 544,
+          "y": 0,
+          "w": 136,
+          "h": 80
+        },
+        {
+          "x": 680,
+          "y": 0,
+          "w": 136,
+          "h": 80
+        }
+      ],
+      "duration": 0.3,
+      "frameDuration": 0.05,
+      "loop": true
+    }
+  },
+  "spritesheet": "acid-spit.png",
+  "owner": "cuspidor"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "carapaca",
+  "name": "Carapaça",
+  "gameId": "carapace",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/carapaca",
+  "description": "Armadura orgânica: placas de quitina marrom que nascem da carne, cabeça de besouro com mandíbulas e quatro olhos âmbar.",
+  "clothing": "Sem roupas: placas externas orgânicas (quitina), espinhos nos ombros, antebraços encouraçados.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "flesh": "#8a5a4e",
+    "plate": "#6a4f3a",
+    "plateLight": "#9a7a58",
+    "plateEdge": "#3a2a1e",
+    "glow": "#ffb35a",
+    "eye": "#e8b04a",
+    "mouth": "#2a1410",
+    "spike": "#d8c8a8",
+    "raw": "#b0504a",
+    "rawDark": "#7a2a26"
+  },
+  "exports": {
+    "spritesheet": "exports/pesos-pesados/carapaca/carapaca.png",
+    "metadata": "exports/pesos-pesados/carapaca/carapaca.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.4,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "A Carapaça não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.85,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.7,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Regeneração de armadura (special)",
+      "frames": 8,
+      "duration": 5.2,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "armor-regrowth",
+      "kind": "effect",
+      "label": "Regeneração da armadura",
+      "source": "src/zombies/pesos-pesados/carapaca/assets/effects/armor-regrowth.js",
+      "spritesheet": "exports/pesos-pesados/carapaca/assets/effects/armor-regrowth.png",
+      "metadata": "exports/pesos-pesados/carapaca/assets/effects/armor-regrowth.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "plate-shard",
+      "kind": "effect",
+      "label": "Fragmentos de placa",
+      "source": "src/zombies/pesos-pesados/carapaca/assets/effects/plate-shard.js",
+      "spritesheet": "exports/pesos-pesados/carapaca/assets/effects/plate-shard.png",
+      "metadata": "exports/pesos-pesados/carapaca/assets/effects/plate-shard.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/pesos-pesados/carapaca/assets/effects/blood-stain.js",
+      "spritesheet": "exports/pesos-pesados/carapaca/assets/effects/blood-stain.png",
+      "metadata": "exports/pesos-pesados/carapaca/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

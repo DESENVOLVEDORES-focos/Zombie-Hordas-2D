@@ -1,0 +1,108 @@
+{
+  "id": "comum",
+  "name": "Comum",
+  "gameId": "common",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/comum",
+  "description": "Modelo-base do jogo: sombra, tronco oval, braços estendidos, cabeça pequena e rosto escuro. Serve de referência de escala (~32 × 32).",
+  "clothing": "Civil urbano: camisa cinza-azulada com gola, manga rasgada e mancha escura.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#7f9c66",
+    "cloth": "#4b5663",
+    "detail": "#3a2a2a",
+    "face": "#2b1c1a",
+    "eye": "#e6e0a2",
+    "hair": "#1d1412",
+    "wound": "#8a2b2b",
+    "collar": "#6b7684"
+  },
+  "exports": {
+    "spritesheet": "exports/base-e-pressao/comum/comum.png",
+    "metadata": "exports/base-e-pressao/comum/comum.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Zumbi Comum não corre: só possui a caminhada."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": false,
+      "reason": "O Zumbi Comum não possui habilidade especial."
+    }
+  ],
+  "assets": [
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/base-e-pressao/comum/assets/effects/blood-stain.js",
+      "spritesheet": "exports/base-e-pressao/comum/assets/effects/blood-stain.png",
+      "metadata": "exports/base-e-pressao/comum/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

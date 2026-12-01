@@ -1,0 +1,134 @@
+{
+  "id": "incendiario",
+  "name": "Incendiário",
+  "gameId": "incendiary",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/incendiario",
+  "description": "Aparência chamuscada: pele carbonizada com rachaduras brilhantes, ombros e mãos em chamas, boca com fogo.",
+  "clothing": "Frentista de posto: macacão azul queimado com logo, boné virado para trás chamuscado.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#4d3d33",
+    "cloth": "#2c3b52",
+    "cap": "#7a3320",
+    "soot": "#1a1512",
+    "crack": "#ff7a1a",
+    "eye": "#ffa51f",
+    "mouth": "#ff5a1a",
+    "ember": "#ffb347",
+    "patch": "#c93c2b"
+  },
+  "exports": {
+    "spritesheet": "exports/base-e-pressao/incendiario/incendiario.png",
+    "metadata": "exports/base-e-pressao/incendiario/incendiario.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.6,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Incendiário não possui corrida própria."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 1,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Rastro de chamas (special)",
+      "frames": 8,
+      "duration": 3.2,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "fire-projectile",
+      "kind": "projectile",
+      "label": "Projétil de fogo",
+      "source": "src/zombies/base-e-pressao/incendiario/assets/projectiles/fire-projectile.js",
+      "spritesheet": "exports/base-e-pressao/incendiario/assets/projectiles/fire-projectile.png",
+      "metadata": "exports/base-e-pressao/incendiario/assets/projectiles/fire-projectile.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "flame-trail",
+      "kind": "effect",
+      "label": "Rastro de chamas",
+      "source": "src/zombies/base-e-pressao/incendiario/assets/effects/flame-trail.js",
+      "spritesheet": "exports/base-e-pressao/incendiario/assets/effects/flame-trail.png",
+      "metadata": "exports/base-e-pressao/incendiario/assets/effects/flame-trail.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/base-e-pressao/incendiario/assets/effects/blood-stain.js",
+      "spritesheet": "exports/base-e-pressao/incendiario/assets/effects/blood-stain.png",
+      "metadata": "exports/base-e-pressao/incendiario/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

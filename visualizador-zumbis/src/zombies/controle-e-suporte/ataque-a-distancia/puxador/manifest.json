@@ -1,0 +1,126 @@
+{
+  "id": "puxador",
+  "name": "Puxador (Arremessador)",
+  "gameId": "puller",
+  "category": "ataque-a-distancia",
+  "categoryLabel": "Controle e suporte — Ataque à distância e controle",
+  "folder": "controle-e-suporte/ataque-a-distancia/puxador",
+  "description": "Cabeça alta e estreita com crina escura, olhos de sapo laterais e uma boca-fenda enorme de onde sai uma língua longa.",
+  "clothing": "Pescador: colete cáqui com bolsos, corda atravessada no peito com anzol, camisa azul rasgada.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8d8aa8",
+    "skinDark": "#6f6c8a",
+    "shirt": "#3f5a6b",
+    "vest": "#8a6a3b",
+    "rope": "#c8b37a",
+    "tongue": "#d9577a",
+    "tongueDark": "#a33656",
+    "mane": "#1f1a24",
+    "eye": "#ffb340",
+    "mouth": "#3a0f1c",
+    "hook": "#cfd5db",
+    "nail": "#d8d2e0"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/puxador/puxador.png",
+    "metadata": "exports/controle-e-suporte/ataque-a-distancia/puxador/puxador.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.2,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Puxador não possui corrida: sua ameaça é a língua (attack/special)."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Língua agarra e puxa (special)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "tongue",
+      "kind": "effect",
+      "label": "Língua / tentáculo",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/puxador/assets/effects/tongue.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/puxador/assets/effects/tongue.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/puxador/assets/effects/tongue.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/puxador/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/puxador/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/puxador/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

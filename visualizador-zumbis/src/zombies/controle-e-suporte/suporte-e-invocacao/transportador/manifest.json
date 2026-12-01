@@ -1,0 +1,129 @@
+{
+  "id": "transportador",
+  "name": "Transportador",
+  "gameId": "carrier",
+  "category": "suporte-e-invocacao",
+  "categoryLabel": "Controle e suporte — Suporte e invocação",
+  "folder": "controle-e-suporte/suporte-e-invocacao/transportador",
+  "description": "Carrega uma gaiola de arame nas costas com pequenas criaturas. Gorro de lã com pompom, barba por fazer e olhos vermelhos.",
+  "clothing": "Entregador/técnico: jaqueta laranja com faixas refletivas, luvas pretas, gorro de lã azul.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8a9f84",
+    "jacket": "#d9722b",
+    "stripe": "#e8efe0",
+    "cage": "#4a4f57",
+    "mesh": "#8a929c",
+    "beanie": "#2f5d8a",
+    "beanieStripe": "#e8e8e8",
+    "pom": "#e8e8e8",
+    "glove": "#3a3a3a",
+    "eye": "#d85a4a",
+    "mouth": "#2a1a18",
+    "beard": "#4a4036"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/transportador/transportador.png",
+    "metadata": "exports/controle-e-suporte/suporte-e-invocacao/transportador/transportador.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.2,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Transportador não possui corrida: o peso da gaiola o impede."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.85,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Liberar criaturas (special)",
+      "frames": 8,
+      "duration": 5,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "critter",
+      "kind": "creature",
+      "label": "Criatura carregada / liberada (personagem independente)",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/transportador/assets/creatures/critter.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/transportador/assets/creatures/critter.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/transportador/assets/creatures/critter.json",
+      "animations": [
+        "carried",
+        "leap",
+        "walk",
+        "attack"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/transportador/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/transportador/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/transportador/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

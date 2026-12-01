@@ -1,0 +1,136 @@
+{
+  "id": "fungico",
+  "name": "Fúngico",
+  "gameId": "fungal",
+  "category": "ataque-a-distancia",
+  "categoryLabel": "Controle e suporte — Ataque à distância e controle",
+  "folder": "controle-e-suporte/ataque-a-distancia/fungico",
+  "description": "Corpo coberto de fungos: grande cogumelo brotando da cabeça, olhos ciano desiguais, boca com micélio, cogumelos nas costas.",
+  "clothing": "Civil: jaqueta de pântano apodrecida, manchas de mofo, fungos \"orelha-de-pau\" nos braços.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#6f8a62",
+    "jacket": "#6b5a3a",
+    "cap1": "#8a4fa8",
+    "cap2": "#3fb6a8",
+    "spot": "#e8e0c8",
+    "spore": "#b9f27a",
+    "eye": "#7fffd4",
+    "mouth": "#2a2018",
+    "mold": "#4a6a3a",
+    "shelf": "#c8a878",
+    "thread": "#e8f0d8"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/fungico/fungico.png",
+    "metadata": "exports/controle-e-suporte/ataque-a-distancia/fungico/fungico.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.4,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.2,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Fúngico não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 1,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Crescimento fúngico (special)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "spore-cloud",
+      "kind": "effect",
+      "label": "Nuvem de esporos",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/spore-cloud.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/spore-cloud.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/spore-cloud.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "fungus-growth",
+      "kind": "effect",
+      "label": "Crescimento fúngico",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/fungus-growth.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/fungus-growth.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/fungus-growth.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/fungico/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

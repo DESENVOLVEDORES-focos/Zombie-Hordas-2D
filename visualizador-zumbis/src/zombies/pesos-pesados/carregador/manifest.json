@@ -1,0 +1,167 @@
+{
+  "id": "carregador",
+  "name": "Carregador (Ariete)",
+  "gameId": "charger",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/carregador",
+  "description": "Corpo inclinado para a frente, braços algemados para trás e capacete de aço em forma de aríete com chifres.",
+  "clothing": "Presidiário: macacão laranja listrado nas costas, tênis claros, algemas, capacete de aço improvisado.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8d9a78",
+    "suit": "#d9732a",
+    "suitDark": "#9a4a14",
+    "stripe": "#1a1a1a",
+    "shoe": "#e8e8e8",
+    "steel": "#5a5f66",
+    "steelDark": "#2f3338",
+    "steelLight": "#8a9098",
+    "horn": "#c8bea0",
+    "eye": "#ff4a2a",
+    "chain": "#9aa0a8",
+    "number": "#f4f4f4"
+  },
+  "exports": {
+    "spritesheet": "exports/pesos-pesados/carregador/carregador.png",
+    "metadata": "exports/pesos-pesados/carregador/carregador.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.6,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": true,
+      "label": "Correr (run)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": true
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Investida completa (special)",
+      "frames": 8,
+      "duration": 3,
+      "loop": false
+    },
+    {
+      "id": "charge-prep",
+      "available": true,
+      "extra": true,
+      "label": "Investida 1/3 — Preparação",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": false
+    },
+    {
+      "id": "charge-dash",
+      "available": true,
+      "extra": true,
+      "label": "Investida 2/3 — Arrancada",
+      "frames": 8,
+      "duration": 0.9,
+      "loop": false
+    },
+    {
+      "id": "charge-impact",
+      "available": true,
+      "extra": true,
+      "label": "Investida 3/3 — Impacto",
+      "frames": 8,
+      "duration": 1,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "dust-trail",
+      "kind": "effect",
+      "label": "Poeira da arrancada",
+      "source": "src/zombies/pesos-pesados/carregador/assets/effects/dust-trail.js",
+      "spritesheet": "exports/pesos-pesados/carregador/assets/effects/dust-trail.png",
+      "metadata": "exports/pesos-pesados/carregador/assets/effects/dust-trail.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "impact-burst",
+      "kind": "effect",
+      "label": "Impacto da investida",
+      "source": "src/zombies/pesos-pesados/carregador/assets/effects/impact-burst.js",
+      "spritesheet": "exports/pesos-pesados/carregador/assets/effects/impact-burst.png",
+      "metadata": "exports/pesos-pesados/carregador/assets/effects/impact-burst.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/pesos-pesados/carregador/assets/effects/blood-stain.js",
+      "spritesheet": "exports/pesos-pesados/carregador/assets/effects/blood-stain.png",
+      "metadata": "exports/pesos-pesados/carregador/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

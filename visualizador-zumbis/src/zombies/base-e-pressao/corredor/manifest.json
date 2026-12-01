@@ -1,0 +1,124 @@
+{
+  "id": "corredor",
+  "name": "Corredor",
+  "gameId": "frenetic",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/corredor",
+  "description": "Magro e veloz: inclinado para a frente, cabeça alongada, cabelo espetado jogado para trás e boca escancarada.",
+  "clothing": "Esportista: camisa de corrida azul com faixas e número, short escuro, tênis claros, bandana vermelha.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#93ac6c",
+    "jersey": "#2f7fb8",
+    "stripe": "#e8eef2",
+    "shorts": "#1d2a44",
+    "shoe": "#e6e6e6",
+    "hair": "#2b1a10",
+    "band": "#c0392b",
+    "eye": "#ff6a3a",
+    "mouth": "#2a0b0b",
+    "teeth": "#f0ecd8"
+  },
+  "exports": {
+    "spritesheet": "exports/base-e-pressao/corredor/corredor.png",
+    "metadata": "exports/base-e-pressao/corredor/corredor.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 0.7,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": true,
+      "label": "Correr (run)",
+      "frames": 8,
+      "duration": 0.42,
+      "loop": true
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.55,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": false,
+      "reason": "O Corredor não possui habilidade especial: sua identidade é a corrida (run)."
+    }
+  ],
+  "assets": [
+    {
+      "id": "speed-lines",
+      "kind": "effect",
+      "label": "Riscos de velocidade",
+      "source": "src/zombies/base-e-pressao/corredor/assets/effects/speed-lines.js",
+      "spritesheet": "exports/base-e-pressao/corredor/assets/effects/speed-lines.png",
+      "metadata": "exports/base-e-pressao/corredor/assets/effects/speed-lines.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/base-e-pressao/corredor/assets/effects/blood-stain.js",
+      "spritesheet": "exports/base-e-pressao/corredor/assets/effects/blood-stain.png",
+      "metadata": "exports/base-e-pressao/corredor/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

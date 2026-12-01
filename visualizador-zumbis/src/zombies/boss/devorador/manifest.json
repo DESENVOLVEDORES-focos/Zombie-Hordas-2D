@@ -1,0 +1,127 @@
+{
+  "id": "devorador",
+  "name": "O Devorador",
+  "gameId": "devourer",
+  "category": "boss",
+  "categoryLabel": "Boss",
+  "folder": "boss/devorador",
+  "description": "Chefe imponente: colosso de carne roxa com uma boca mutante gigantesca (anéis de dentes que giram, garganta brilhante), quatro olhos e espinhos na coluna.",
+  "clothing": "Restos de um avental de açougueiro manchado de sangue.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "boss",
+  "frameWorldUnits": 120,
+  "pixelsPerUnit": 3,
+  "origin": {
+    "x": 180,
+    "y": 180,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#6a3a4a",
+    "skinLight": "#8a5566",
+    "belly": "#a86a6a",
+    "mawInner": "#2a0610",
+    "throat": "#ff4a5a",
+    "teeth": "#efe6c8",
+    "tongue": "#c8506a",
+    "eye": "#ffd23a",
+    "pupil": "#1a0a10",
+    "apron": "#d8d0c0",
+    "apronStain": "#8a1a1a",
+    "spike": "#cdbf9f",
+    "claw": "#e8dcc0"
+  },
+  "exports": {
+    "spritesheet": "exports/boss/devorador/devorador.png",
+    "metadata": "exports/boss/devorador/devorador.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.8,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Devorador não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (mordida)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.7,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Sucção (special)",
+      "frames": 8,
+      "duration": 4.4,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "suction-cone",
+      "kind": "effect",
+      "label": "Cone de sucção",
+      "source": "src/zombies/boss/devorador/assets/effects/suction-cone.js",
+      "spritesheet": "exports/boss/devorador/assets/effects/suction-cone.png",
+      "metadata": "exports/boss/devorador/assets/effects/suction-cone.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/boss/devorador/assets/effects/blood-stain.js",
+      "spritesheet": "exports/boss/devorador/assets/effects/blood-stain.png",
+      "metadata": "exports/boss/devorador/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

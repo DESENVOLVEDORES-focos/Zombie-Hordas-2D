@@ -1,0 +1,96 @@
+{
+  "id": "fury-mark",
+  "kind": "effect",
+  "label": "Marca de fúria (aliado inspirado)",
+  "description": "Símbolo de raiva vermelho e vapor sobre os aliados afetados.",
+  "width": 1280,
+  "height": 160,
+  "frameWidth": 160,
+  "frameHeight": 160,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 80,
+    "y": 80
+  },
+  "cellUnits": {
+    "w": 40,
+    "h": 40
+  },
+  "originUnits": {
+    "x": 20,
+    "y": 20
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Marca de fúria (aliado inspirado)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 160,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 320,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 640,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 800,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        },
+        {
+          "x": 1120,
+          "y": 0,
+          "w": 160,
+          "h": 160
+        }
+      ],
+      "duration": 0.6,
+      "frameDuration": 0.075,
+      "loop": true
+    }
+  },
+  "spritesheet": "fury-mark.png",
+  "owner": "inspirador"
+}

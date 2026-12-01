@@ -1,0 +1,110 @@
+{
+  "id": "smoke-cloud",
+  "kind": "effect",
+  "label": "Nuvem de fumaça densa",
+  "description": "Fumaça preta e opaca que cobre visualmente os zumbis que passam por trás. params.r controla o raio.",
+  "width": 4800,
+  "height": 480,
+  "frameWidth": 480,
+  "frameHeight": 480,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 240,
+    "y": 240
+  },
+  "cellUnits": {
+    "w": 120,
+    "h": 120
+  },
+  "originUnits": {
+    "x": 60,
+    "y": 60
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Nuvem de fumaça densa",
+      "row": 0,
+      "frames": 10,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1440,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1920,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2880,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3360,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3840,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 4320,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        }
+      ],
+      "duration": 1.6,
+      "frameDuration": 0.16,
+      "loop": true
+    }
+  },
+  "spritesheet": "smoke-cloud.png",
+  "owner": "cegante"
+}

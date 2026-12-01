@@ -1,0 +1,459 @@
+{
+  "id": "devorador",
+  "name": "O Devorador",
+  "gameId": "devourer",
+  "category": "boss",
+  "categoryLabel": "Boss",
+  "folder": "boss/devorador",
+  "description": "Chefe imponente: colosso de carne roxa com uma boca mutante gigantesca (anéis de dentes que giram, garganta brilhante), quatro olhos e espinhos na coluna.",
+  "clothing": "Restos de um avental de açougueiro manchado de sangue.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "boss",
+  "frameWorldUnits": 120,
+  "pixelsPerUnit": 3,
+  "origin": {
+    "x": 180,
+    "y": 180,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "spritesheet": "devorador.png",
+  "sheet": {
+    "width": 2880,
+    "height": 2160,
+    "frameWidth": 360,
+    "frameHeight": 360,
+    "layout": "linhas = animações (na ordem de animationOrder); colunas = quadros"
+  },
+  "animationOrder": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt",
+    "death",
+    "special"
+  ],
+  "animations": {
+    "idle": {
+      "label": "Parada (idle)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 360,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 720,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1080,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1440,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1800,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2160,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2520,
+          "y": 0,
+          "w": 360,
+          "h": 360
+        }
+      ],
+      "duration": 2.8,
+      "frameDuration": 0.35,
+      "loop": true,
+      "description": "A boca respira abrindo e fechando; os dentes giram devagar."
+    },
+    "walk": {
+      "label": "Andar (walk)",
+      "row": 1,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 360,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 720,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1080,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1440,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1800,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2160,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2520,
+          "y": 360,
+          "w": 360,
+          "h": 360
+        }
+      ],
+      "duration": 1.8,
+      "frameDuration": 0.225,
+      "loop": true,
+      "description": "Passos de colosso; o corpo balança e a boca baba."
+    },
+    "attack": {
+      "label": "Ataque (mordida)",
+      "row": 2,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 360,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 720,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1080,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1440,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1800,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2160,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2520,
+          "y": 720,
+          "w": 360,
+          "h": 360
+        }
+      ],
+      "duration": 1.1,
+      "frameDuration": 0.1375,
+      "loop": false,
+      "description": "Recua, abre a boca ao máximo e avança fechando as mandíbulas contra o alvo."
+    },
+    "hurt": {
+      "label": "Dano (hurt)",
+      "row": 3,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 360,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 720,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1080,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1440,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1800,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2160,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2520,
+          "y": 1080,
+          "w": 360,
+          "h": 360
+        }
+      ],
+      "duration": 0.7,
+      "frameDuration": 0.0875,
+      "loop": false,
+      "description": "Reação ao receber um golpe: flash branco e recuo."
+    },
+    "death": {
+      "label": "Morte (death)",
+      "row": 4,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 360,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 720,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1080,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1440,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1800,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2160,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2520,
+          "y": 1440,
+          "w": 360,
+          "h": 360
+        }
+      ],
+      "duration": 2.6,
+      "frameDuration": 0.325,
+      "loop": false,
+      "description": "Desaba lentamente; o corpo some e uma enorme mancha de sangue permanece."
+    },
+    "special": {
+      "label": "Sucção (special)",
+      "row": 5,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 360,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 720,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1080,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1440,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 1800,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2160,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        },
+        {
+          "x": 2520,
+          "y": 1800,
+          "w": 360,
+          "h": 360
+        }
+      ],
+      "duration": 4.4,
+      "frameDuration": 0.55,
+      "loop": false,
+      "description": "Abre a boca e aspira: um cone (triângulo) liga o alvo à boca; o alvo e o jogador são arrastados e os projéteis em voo (fogo e ácido) também são sugados em curva, encolhendo ao entrar na boca."
+    }
+  },
+  "unavailable": {
+    "run": "O Devorador não possui corrida."
+  },
+  "notes": "Spritesheet contém somente o corpo. Efeitos, projéteis e criaturas estão em assets/."
+}

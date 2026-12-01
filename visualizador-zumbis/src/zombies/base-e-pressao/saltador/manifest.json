@@ -1,0 +1,125 @@
+{
+  "id": "saltador",
+  "name": "Saltador (Escalador)",
+  "gameId": "climber",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/saltador",
+  "description": "Agachado, coxas enormes dobradas, braços longos com garras de escalada e capuz pontudo com presas.",
+  "clothing": "Acrobata urbano / trabalhador: moletom laranja com capuz, calça azul, tênis, mochila com corda.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8fa37c",
+    "hood": "#a8622a",
+    "hoodDark": "#7a4519",
+    "pants": "#2f3b52",
+    "shoe": "#d8d8d8",
+    "pack": "#3a3f46",
+    "rope": "#d2bb82",
+    "eye": "#ffd23a",
+    "mouth": "#1b1214",
+    "teeth": "#ece7d2",
+    "claw": "#d8d2b8"
+  },
+  "exports": {
+    "spritesheet": "exports/base-e-pressao/saltador/saltador.png",
+    "metadata": "exports/base-e-pressao/saltador/saltador.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.5,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Saltador não possui corrida: sua mobilidade é o salto (special)."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.65,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Salto (special)",
+      "frames": 8,
+      "duration": 1.7,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "landing-dust",
+      "kind": "effect",
+      "label": "Poeira de salto",
+      "source": "src/zombies/base-e-pressao/saltador/assets/effects/landing-dust.js",
+      "spritesheet": "exports/base-e-pressao/saltador/assets/effects/landing-dust.png",
+      "metadata": "exports/base-e-pressao/saltador/assets/effects/landing-dust.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/base-e-pressao/saltador/assets/effects/blood-stain.js",
+      "spritesheet": "exports/base-e-pressao/saltador/assets/effects/blood-stain.png",
+      "metadata": "exports/base-e-pressao/saltador/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

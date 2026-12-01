@@ -1,0 +1,110 @@
+{
+  "id": "volatile-explosion",
+  "kind": "effect",
+  "label": "Explosão do Explosivo",
+  "description": "Clarão, nuvem química, onda de choque ampla, grumos viscosos e marca queimada no chão.",
+  "width": 4800,
+  "height": 480,
+  "frameWidth": 480,
+  "frameHeight": 480,
+  "pixelsPerUnit": 3.636,
+  "originPx": {
+    "x": 240,
+    "y": 240
+  },
+  "cellUnits": {
+    "w": 132,
+    "h": 132
+  },
+  "originUnits": {
+    "x": 66,
+    "y": 66
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Explosão do Explosivo",
+      "row": 0,
+      "frames": 10,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1440,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1920,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2880,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3360,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3840,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 4320,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        }
+      ],
+      "duration": 1.1,
+      "frameDuration": 0.11,
+      "loop": false
+    }
+  },
+  "spritesheet": "volatile-explosion.png",
+  "owner": "explosivo"
+}

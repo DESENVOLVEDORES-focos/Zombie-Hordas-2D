@@ -1,0 +1,137 @@
+{
+  "id": "inspirador",
+  "name": "Inspirador",
+  "gameId": "inspirer",
+  "category": "suporte-e-invocacao",
+  "categoryLabel": "Controle e suporte — Suporte e invocação",
+  "folder": "controle-e-suporte/suporte-e-invocacao/inspirador",
+  "description": "Aparência de líder: mandíbula quadrada, topete duro, olhos de brasa, capa vermelha, estandarte nas costas e punho erguido.",
+  "clothing": "Oficial militar: casaco vinho com faixa, dragonas douradas, capa vermelha.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#a29a78",
+    "coat": "#6b2a2a",
+    "coatDark": "#4a1c1c",
+    "gold": "#e0b43a",
+    "cape": "#a8322e",
+    "sash": "#d9d2b0",
+    "hair": "#2a1a14",
+    "eye": "#ff5a3a",
+    "mouth": "#2a1010",
+    "flag": "#c0392b",
+    "pole": "#8a6a3a",
+    "brow": "#1c1210"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/inspirador.png",
+    "metadata": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/inspirador.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Inspirador não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Inspirar (special)",
+      "frames": 8,
+      "duration": 3.6,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "inspire-aura",
+      "kind": "effect",
+      "label": "Aura de inspiração",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/inspire-aura.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/inspire-aura.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/inspire-aura.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "fury-mark",
+      "kind": "effect",
+      "label": "Marca de fúria (aliado inspirado)",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/fury-mark.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/fury-mark.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/fury-mark.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/suporte-e-invocacao/inspirador/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

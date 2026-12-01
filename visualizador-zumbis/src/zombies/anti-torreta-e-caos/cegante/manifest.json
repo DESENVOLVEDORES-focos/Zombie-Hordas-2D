@@ -1,0 +1,124 @@
+{
+  "id": "cegante",
+  "name": "Cegante (Fumaceiro)",
+  "gameId": "blinder",
+  "category": "anti-torreta-e-caos",
+  "categoryLabel": "Anti-torreta e caos",
+  "folder": "anti-torreta-e-caos/cegante",
+  "description": "Coberto de fuligem, com máscara de gás de lentes âmbar e um tanque nas costas que solta fumaça escura.",
+  "clothing": "Capa de chuva preta com capuz, luvas pretas, máscara de gás com mangueiras.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#6a6f72",
+    "coat": "#2a2d33",
+    "coatLight": "#3d4148",
+    "mask": "#1c1e22",
+    "lens": "#ffb347",
+    "canister": "#55595f",
+    "hose": "#16181b",
+    "smoke": "#26262b",
+    "glove": "#17181a",
+    "strap": "#6a6f72"
+  },
+  "exports": {
+    "spritesheet": "exports/anti-torreta-e-caos/cegante/cegante.png",
+    "metadata": "exports/anti-torreta-e-caos/cegante/cegante.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Cegante não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Nuvens de fumaça (special)",
+      "frames": 8,
+      "duration": 5,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "smoke-cloud",
+      "kind": "effect",
+      "label": "Nuvem de fumaça densa",
+      "source": "src/zombies/anti-torreta-e-caos/cegante/assets/effects/smoke-cloud.js",
+      "spritesheet": "exports/anti-torreta-e-caos/cegante/assets/effects/smoke-cloud.png",
+      "metadata": "exports/anti-torreta-e-caos/cegante/assets/effects/smoke-cloud.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/anti-torreta-e-caos/cegante/assets/effects/blood-stain.js",
+      "spritesheet": "exports/anti-torreta-e-caos/cegante/assets/effects/blood-stain.png",
+      "metadata": "exports/anti-torreta-e-caos/cegante/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

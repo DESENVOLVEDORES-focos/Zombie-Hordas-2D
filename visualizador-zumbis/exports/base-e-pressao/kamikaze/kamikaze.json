@@ -1,0 +1,390 @@
+{
+  "id": "kamikaze",
+  "name": "Kamikaze (Velocista Bomba)",
+  "gameId": "kamikaze",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/kamikaze",
+  "description": "Magro, com tanque explosivo vermelho visível nas costas; cabeça careca costurada e grito escancarado.",
+  "clothing": "Civil: camiseta cáqui suja, alças de couro prendendo o tanque, detonador na mão.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "spritesheet": "kamikaze.png",
+  "sheet": {
+    "width": 1536,
+    "height": 960,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "layout": "linhas = animações (na ordem de animationOrder); colunas = quadros"
+  },
+  "animationOrder": [
+    "idle",
+    "walk",
+    "run",
+    "hurt",
+    "special"
+  ],
+  "animations": {
+    "idle": {
+      "label": "Parada (idle)",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1152,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1344,
+          "y": 0,
+          "w": 192,
+          "h": 192
+        }
+      ],
+      "duration": 1.2,
+      "frameDuration": 0.15,
+      "loop": true,
+      "description": "Treme de ansiedade; a luz do tanque pisca."
+    },
+    "walk": {
+      "label": "Andar (walk)",
+      "row": 1,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 960,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1152,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1344,
+          "y": 192,
+          "w": 192,
+          "h": 192
+        }
+      ],
+      "duration": 0.75,
+      "frameDuration": 0.0938,
+      "loop": true,
+      "description": "Ciclo de caminhada em loop."
+    },
+    "run": {
+      "label": "Correr (run)",
+      "row": 2,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 960,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1152,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1344,
+          "y": 384,
+          "w": 192,
+          "h": 192
+        }
+      ],
+      "duration": 0.45,
+      "frameDuration": 0.0563,
+      "loop": true,
+      "description": "Disparada em direção ao alvo, gritando."
+    },
+    "hurt": {
+      "label": "Dano (hurt)",
+      "row": 3,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 960,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1152,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1344,
+          "y": 576,
+          "w": 192,
+          "h": 192
+        }
+      ],
+      "duration": 0.5,
+      "frameDuration": 0.0625,
+      "loop": false,
+      "description": "Reação ao receber um golpe: flash branco e recuo."
+    },
+    "special": {
+      "label": "Explosão (special — animação final)",
+      "row": 4,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 960,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1152,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        },
+        {
+          "x": 1344,
+          "y": 768,
+          "w": 192,
+          "h": 192
+        }
+      ],
+      "duration": 2,
+      "frameDuration": 0.25,
+      "loop": false,
+      "description": "Acende o pavio, o tanque infla e brilha, o corpo estoura. A explosão é o fim: não existe animação de morte depois dela. Sobra uma mancha de sangue (asset separado)."
+    }
+  },
+  "unavailable": {
+    "attack": "O Kamikaze não ataca de outra forma: seu \"ataque\" é explodir (veja special).",
+    "death": "Sem animação de morte separada: a explosão (special) é a animação final."
+  },
+  "notes": "Spritesheet contém somente o corpo. Efeitos, projéteis e criaturas estão em assets/."
+}

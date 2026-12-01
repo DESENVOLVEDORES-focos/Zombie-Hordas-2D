@@ -1,0 +1,110 @@
+{
+  "id": "emp-pulse",
+  "kind": "effect",
+  "label": "Pulso EMP",
+  "description": "Anéis azuis tracejados com faíscas ao longo da borda, expandindo-se do Elétrico.",
+  "width": 4800,
+  "height": 480,
+  "frameWidth": 480,
+  "frameHeight": 480,
+  "pixelsPerUnit": 2.667,
+  "originPx": {
+    "x": 240,
+    "y": 240
+  },
+  "cellUnits": {
+    "w": 180,
+    "h": 180
+  },
+  "originUnits": {
+    "x": 90,
+    "y": 90
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Pulso EMP",
+      "row": 0,
+      "frames": 10,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1440,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 1920,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 2880,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3360,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 3840,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        },
+        {
+          "x": 4320,
+          "y": 0,
+          "w": 480,
+          "h": 480
+        }
+      ],
+      "duration": 1,
+      "frameDuration": 0.1,
+      "loop": false
+    }
+  },
+  "spritesheet": "emp-pulse.png",
+  "owner": "eletrico"
+}

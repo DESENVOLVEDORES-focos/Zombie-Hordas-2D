@@ -1,0 +1,96 @@
+{
+  "id": "landing-dust",
+  "kind": "effect",
+  "label": "Poeira de salto",
+  "description": "Anel de poeira que se expande e some.",
+  "width": 1792,
+  "height": 224,
+  "frameWidth": 224,
+  "frameHeight": 224,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 112,
+    "y": 112
+  },
+  "cellUnits": {
+    "w": 56,
+    "h": 56
+  },
+  "originUnits": {
+    "x": 28,
+    "y": 28
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Poeira de salto",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 224,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 448,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 672,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 896,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 1120,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 1344,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        },
+        {
+          "x": 1568,
+          "y": 0,
+          "w": 224,
+          "h": 224
+        }
+      ],
+      "duration": 0.7,
+      "frameDuration": 0.0875,
+      "loop": false
+    }
+  },
+  "spritesheet": "landing-dust.png",
+  "owner": "saltador"
+}

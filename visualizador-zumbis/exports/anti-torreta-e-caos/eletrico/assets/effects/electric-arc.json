@@ -1,0 +1,96 @@
+{
+  "id": "electric-arc",
+  "kind": "effect",
+  "label": "Arco elétrico",
+  "description": "Descarga serrilhada que liga o Elétrico ao alvo (torreta ou jogador). params.dx/dy definem o destino.",
+  "width": 2944,
+  "height": 160,
+  "frameWidth": 368,
+  "frameHeight": 160,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 32,
+    "y": 80
+  },
+  "cellUnits": {
+    "w": 92,
+    "h": 40
+  },
+  "originUnits": {
+    "x": 8,
+    "y": 20
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Arco elétrico",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 368,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 736,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 1104,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 1472,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 1840,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 2208,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        },
+        {
+          "x": 2576,
+          "y": 0,
+          "w": 368,
+          "h": 160
+        }
+      ],
+      "duration": 0.5,
+      "frameDuration": 0.0625,
+      "loop": true
+    }
+  },
+  "spritesheet": "electric-arc.png",
+  "owner": "eletrico"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "heal-sparkle",
+  "kind": "effect",
+  "label": "Brilho de cura sobre o aliado",
+  "description": "Cruzes verdes e partículas que sobem do aliado afetado pela cura.",
+  "width": 1280,
+  "height": 208,
+  "frameWidth": 160,
+  "frameHeight": 208,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 80,
+    "y": 128
+  },
+  "cellUnits": {
+    "w": 40,
+    "h": 52
+  },
+  "originUnits": {
+    "x": 20,
+    "y": 32
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Brilho de cura sobre o aliado",
+      "row": 0,
+      "frames": 8,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 160,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 320,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 480,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 640,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 800,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 960,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        },
+        {
+          "x": 1120,
+          "y": 0,
+          "w": 160,
+          "h": 208
+        }
+      ],
+      "duration": 1,
+      "frameDuration": 0.125,
+      "loop": false
+    }
+  },
+  "spritesheet": "heal-sparkle.png",
+  "owner": "curandeiro"
+}

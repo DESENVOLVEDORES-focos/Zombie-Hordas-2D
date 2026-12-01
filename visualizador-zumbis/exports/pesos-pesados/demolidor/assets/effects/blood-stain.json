@@ -1,0 +1,82 @@
+{
+  "id": "blood-stain",
+  "kind": "effect",
+  "label": "Mancha de sangue",
+  "description": "Mancha deixada no chão após a morte. Independente do corpo: permanece depois que ele desaparece.",
+  "width": 2208,
+  "height": 368,
+  "frameWidth": 368,
+  "frameHeight": 368,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 184,
+    "y": 184
+  },
+  "cellUnits": {
+    "w": 92,
+    "h": 92
+  },
+  "originUnits": {
+    "x": 46,
+    "y": 46
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Mancha de sangue",
+      "row": 0,
+      "frames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 368,
+          "h": 368
+        },
+        {
+          "x": 368,
+          "y": 0,
+          "w": 368,
+          "h": 368
+        },
+        {
+          "x": 736,
+          "y": 0,
+          "w": 368,
+          "h": 368
+        },
+        {
+          "x": 1104,
+          "y": 0,
+          "w": 368,
+          "h": 368
+        },
+        {
+          "x": 1472,
+          "y": 0,
+          "w": 368,
+          "h": 368
+        },
+        {
+          "x": 1840,
+          "y": 0,
+          "w": 368,
+          "h": 368
+        }
+      ],
+      "duration": 0.9,
+      "frameDuration": 0.15,
+      "loop": false
+    }
+  },
+  "spritesheet": "blood-stain.png",
+  "owner": "demolidor"
+}

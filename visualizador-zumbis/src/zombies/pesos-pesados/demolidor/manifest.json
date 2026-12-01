@@ -1,0 +1,136 @@
+{
+  "id": "demolidor",
+  "name": "Demolidor (Colosso)",
+  "gameId": "colossus",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/demolidor",
+  "description": "Força bruta: ombros e braços colossais, punhos enormes, barbão e gorro de lã.",
+  "clothing": "Lenhador: camisa xadrez vermelha, suspensórios, antebraços nus, gorro de lã azul-petróleo.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8a9a72",
+    "flannel": "#a83a2a",
+    "flannelDark": "#3a1612",
+    "beard": "#3a2a1e",
+    "beanie": "#2a4a5a",
+    "beanieBand": "#1c3440",
+    "strap": "#2a2a2a",
+    "eye": "#e0b050",
+    "brow": "#1c1410",
+    "scar": "#6a4a3a",
+    "mouth": "#2a1010"
+  },
+  "exports": {
+    "spritesheet": "exports/pesos-pesados/demolidor/demolidor.png",
+    "metadata": "exports/pesos-pesados/demolidor/demolidor.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.4,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Demolidor não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque normal (soco duplo)",
+      "frames": 8,
+      "duration": 0.85,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Ataque especial (esmagamento)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "slam-shockwave",
+      "kind": "effect",
+      "label": "Onda de choque do esmagamento",
+      "source": "src/zombies/pesos-pesados/demolidor/assets/effects/slam-shockwave.js",
+      "spritesheet": "exports/pesos-pesados/demolidor/assets/effects/slam-shockwave.png",
+      "metadata": "exports/pesos-pesados/demolidor/assets/effects/slam-shockwave.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "rubble",
+      "kind": "effect",
+      "label": "Entulho e poeira",
+      "source": "src/zombies/pesos-pesados/demolidor/assets/effects/rubble.js",
+      "spritesheet": "exports/pesos-pesados/demolidor/assets/effects/rubble.png",
+      "metadata": "exports/pesos-pesados/demolidor/assets/effects/rubble.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/pesos-pesados/demolidor/assets/effects/blood-stain.js",
+      "spritesheet": "exports/pesos-pesados/demolidor/assets/effects/blood-stain.png",
+      "metadata": "exports/pesos-pesados/demolidor/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

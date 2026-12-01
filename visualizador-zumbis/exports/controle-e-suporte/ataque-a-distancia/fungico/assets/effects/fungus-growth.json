@@ -1,0 +1,110 @@
+{
+  "id": "fungus-growth",
+  "kind": "effect",
+  "label": "Crescimento fúngico",
+  "description": "Micélio radial e cogumelos que brotam em sequência, contaminando o chão.",
+  "width": 4000,
+  "height": 400,
+  "frameWidth": 400,
+  "frameHeight": 400,
+  "pixelsPerUnit": 4,
+  "originPx": {
+    "x": 200,
+    "y": 200
+  },
+  "cellUnits": {
+    "w": 100,
+    "h": 100
+  },
+  "originUnits": {
+    "x": 50,
+    "y": 50
+  },
+  "initialDirection": "+X (direita, ângulo 0)",
+  "animations": {
+    "main": {
+      "label": "Crescimento fúngico",
+      "row": 0,
+      "frames": 10,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "frameRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 400,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 800,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 1200,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 1600,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 2000,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 2400,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 2800,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 3200,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        },
+        {
+          "x": 3600,
+          "y": 0,
+          "w": 400,
+          "h": 400
+        }
+      ],
+      "duration": 1.6,
+      "frameDuration": 0.16,
+      "loop": false
+    }
+  },
+  "spritesheet": "fungus-growth.png",
+  "owner": "fungico"
+}

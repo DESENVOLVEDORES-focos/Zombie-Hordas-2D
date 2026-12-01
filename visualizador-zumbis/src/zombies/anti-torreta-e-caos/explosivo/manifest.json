@@ -1,0 +1,118 @@
+{
+  "id": "explosivo",
+  "name": "Explosivo",
+  "gameId": "explosive",
+  "category": "anti-torreta-e-caos",
+  "categoryLabel": "Anti-torreta e caos",
+  "folder": "anti-torreta-e-caos/explosivo",
+  "description": "Corpo inchado e instável, com rachaduras incandescentes e cabeça pequena de olhos esbugalhados.",
+  "clothing": "Trabalhador: macacão laranja esticado ao limite, botões prestes a saltar.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#a8b070",
+    "cloth": "#d9822b",
+    "clothLight": "#f0a050",
+    "crack": "#ffd34a",
+    "glow": "#ff9a1f",
+    "eye": "#fff3c0",
+    "vein": "#7a4a2a",
+    "mouth": "#3a1a0a",
+    "button": "#c8c8c8",
+    "hair": "#4a3a22"
+  },
+  "exports": {
+    "spritesheet": "exports/anti-torreta-e-caos/explosivo/explosivo.png",
+    "metadata": "exports/anti-torreta-e-caos/explosivo/explosivo.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.3,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Explosivo não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": false,
+      "reason": "O Explosivo não ataca de outra forma: sua habilidade é a própria explosão (special)."
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": false,
+      "reason": "Sem animação de morte separada: a explosão (special) é a morte."
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Explosão (special — causa a morte)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "volatile-explosion",
+      "kind": "effect",
+      "label": "Explosão do Explosivo",
+      "source": "src/zombies/anti-torreta-e-caos/explosivo/assets/effects/volatile-explosion.js",
+      "spritesheet": "exports/anti-torreta-e-caos/explosivo/assets/effects/volatile-explosion.png",
+      "metadata": "exports/anti-torreta-e-caos/explosivo/assets/effects/volatile-explosion.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/anti-torreta-e-caos/explosivo/assets/effects/blood-stain.js",
+      "spritesheet": "exports/anti-torreta-e-caos/explosivo/assets/effects/blood-stain.png",
+      "metadata": "exports/anti-torreta-e-caos/explosivo/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

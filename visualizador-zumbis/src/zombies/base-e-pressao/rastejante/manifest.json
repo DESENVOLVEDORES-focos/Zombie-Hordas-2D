@@ -1,0 +1,111 @@
+{
+  "id": "rastejante",
+  "name": "Rastejante",
+  "gameId": "crawler",
+  "category": "base-e-pressao",
+  "categoryLabel": "Base e pressão",
+  "folder": "base-e-pressao/rastejante",
+  "description": "Corpo baixo rente ao chão, comprido, com uma perna amputada, coluna exposta e cabelo longo cobrindo o rosto.",
+  "clothing": "Executivo: paletó cinza rasgado, camisa branca suja, calça social e sapato.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8a9b78",
+    "jacket": "#3c4048",
+    "shirt": "#c9ccc4",
+    "pants": "#2f3238",
+    "shoe": "#1b1b1d",
+    "hair": "#4a3b30",
+    "eye": "#e8ecd8",
+    "blood": "#7a1a1a",
+    "bone": "#d9d4b8",
+    "nail": "#cfc8b0",
+    "mouth": "#2a0f0f"
+  },
+  "exports": {
+    "spritesheet": "exports/base-e-pressao/rastejante/rastejante.png",
+    "metadata": "exports/base-e-pressao/rastejante/rastejante.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.4,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.5,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Rastejante não corre: só consegue se arrastar (walk)."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.9,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": false,
+      "reason": "O Rastejante não possui habilidade especial."
+    }
+  ],
+  "assets": [
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/base-e-pressao/rastejante/assets/effects/blood-stain.js",
+      "spritesheet": "exports/base-e-pressao/rastejante/assets/effects/blood-stain.png",
+      "metadata": "exports/base-e-pressao/rastejante/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

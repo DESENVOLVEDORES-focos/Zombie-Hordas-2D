@@ -1,0 +1,111 @@
+{
+  "id": "tanque",
+  "name": "Tanque",
+  "gameId": "tank",
+  "category": "pesos-pesados",
+  "categoryLabel": "Pesos pesados",
+  "folder": "pesos-pesados/tanque",
+  "description": "Grande e robusto: tronco largo, ombreiras enormes, braços grossos e capacete com grade.",
+  "clothing": "Jogador de futebol americano: camisa vermelha numerada, ombreiras brancas, capacete azul com listra.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "large",
+  "frameWorldUnits": 64,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 128,
+    "y": 128,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8da07a",
+    "jersey": "#b8312f",
+    "pad": "#dcdcdc",
+    "padShade": "#a8a8a8",
+    "helmet": "#244a8a",
+    "stripe": "#e8e8e8",
+    "mask": "#c8c8c8",
+    "number": "#f4f4f4",
+    "eye": "#ffd23a",
+    "tape": "#efefef",
+    "dark": "#0d1a33"
+  },
+  "exports": {
+    "spritesheet": "exports/pesos-pesados/tanque/tanque.png",
+    "metadata": "exports/pesos-pesados/tanque/tanque.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2.6,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.5,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Tanque não possui corrida."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 1,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.8,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": false,
+      "reason": "O Tanque não possui habilidade especial (sua identidade é a silhueta e o peso)."
+    }
+  ],
+  "assets": [
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/pesos-pesados/tanque/assets/effects/blood-stain.js",
+      "spritesheet": "exports/pesos-pesados/tanque/assets/effects/blood-stain.png",
+      "metadata": "exports/pesos-pesados/tanque/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}

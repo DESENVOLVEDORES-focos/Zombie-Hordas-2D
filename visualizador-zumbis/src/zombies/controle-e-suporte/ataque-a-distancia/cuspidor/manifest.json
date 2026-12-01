@@ -1,0 +1,148 @@
+{
+  "id": "cuspidor",
+  "name": "Cuspidor",
+  "gameId": "spitter",
+  "category": "ataque-a-distancia",
+  "categoryLabel": "Controle e suporte — Ataque à distância e controle",
+  "folder": "controle-e-suporte/ataque-a-distancia/cuspidor",
+  "description": "Cabeça larga com bochechas inchadas, boca em funil escorrendo ácido, olhos esbugalhados e bolsa de ácido na garganta.",
+  "clothing": "Operário de indústria química: avental de borracha laranja queimado pelo ácido, luvas verdes, óculos de proteção na testa.",
+  "initialDirection": "+X (direita, ângulo 0): o personagem nasce virado para a direita; gire o sprite para mudar a direção.",
+  "frameClass": "normal",
+  "frameWorldUnits": 48,
+  "pixelsPerUnit": 4,
+  "origin": {
+    "x": 96,
+    "y": 96,
+    "normalized": [
+      0.5,
+      0.5
+    ],
+    "note": "Centro do quadro = centro do tronco (0,0 do mundo). A sombra faz parte do quadro."
+  },
+  "sourceFiles": {
+    "index": "index.js",
+    "draw": "draw.js",
+    "animations": "animations.js",
+    "palette": "palette.js"
+  },
+  "palette": {
+    "skin": "#8fb05a",
+    "shirt": "#5a6b4a",
+    "apron": "#d9822b",
+    "glove": "#3fa34d",
+    "acid": "#b6ff3c",
+    "acidDark": "#6bbf1d",
+    "eye": "#e4ff6a",
+    "mouth": "#2a1a10",
+    "teeth": "#e9e6c9",
+    "hair": "#3b4a22",
+    "goggle": "#e8d27a",
+    "strap": "#2a2a2a"
+  },
+  "exports": {
+    "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/cuspidor.png",
+    "metadata": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/cuspidor.json"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "available": true,
+      "label": "Parada (idle)",
+      "frames": 8,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "available": true,
+      "label": "Andar (walk)",
+      "frames": 8,
+      "duration": 1.1,
+      "loop": true
+    },
+    {
+      "id": "run",
+      "available": false,
+      "reason": "O Cuspidor não possui corrida: ele se posiciona e cospe."
+    },
+    {
+      "id": "attack",
+      "available": true,
+      "label": "Ataque (attack)",
+      "frames": 8,
+      "duration": 0.9,
+      "loop": false
+    },
+    {
+      "id": "hurt",
+      "available": true,
+      "label": "Dano (hurt)",
+      "frames": 8,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "id": "death",
+      "available": true,
+      "label": "Morte (death)",
+      "frames": 8,
+      "duration": 1.4,
+      "loop": false
+    },
+    {
+      "id": "special",
+      "available": true,
+      "label": "Glóbulo ácido em arco (special)",
+      "frames": 8,
+      "duration": 2.2,
+      "loop": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "acid-spit",
+      "kind": "projectile",
+      "label": "Cuspe ácido (ataque)",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/cuspidor/assets/projectiles/acid-spit.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/projectiles/acid-spit.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/projectiles/acid-spit.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "acid-lob",
+      "kind": "projectile",
+      "label": "Glóbulo ácido (especial)",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/cuspidor/assets/projectiles/acid-lob.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/projectiles/acid-lob.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/projectiles/acid-lob.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "acid-puddle",
+      "kind": "effect",
+      "label": "Poça de ácido",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/cuspidor/assets/effects/acid-puddle.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/effects/acid-puddle.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/effects/acid-puddle.json",
+      "animations": [
+        "main"
+      ]
+    },
+    {
+      "id": "blood-stain",
+      "kind": "effect",
+      "label": "Mancha de sangue",
+      "source": "src/zombies/controle-e-suporte/ataque-a-distancia/cuspidor/assets/effects/blood-stain.js",
+      "spritesheet": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/effects/blood-stain.png",
+      "metadata": "exports/controle-e-suporte/ataque-a-distancia/cuspidor/assets/effects/blood-stain.json",
+      "animations": [
+        "main"
+      ]
+    }
+  ]
+}
