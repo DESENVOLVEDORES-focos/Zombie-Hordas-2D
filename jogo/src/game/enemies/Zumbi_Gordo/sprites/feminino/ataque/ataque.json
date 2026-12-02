@@ -1,0 +1,42 @@
+{
+  "id": "ataque",
+  "nome": "Atacando",
+  "modelo": "feminino",
+  "arquivo": "ataque.png",
+  "quadros": 8,
+  "largura": 160,
+  "altura": 160,
+  "pivo": [
+    80,
+    80
+  ],
+  "fps": 10,
+  "loop": false,
+  "duracaoDeCadaQuadroMs": [
+    100,
+    130,
+    160,
+    60,
+    180,
+    140,
+    120,
+    100
+  ],
+  "ordemDosQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "aparencia": {
+    "modelo": "feminino",
+    "camisa": "azul_acinzentado",
+    "calca": "jeans_escuro",
+    "tom": 0,
+    "desgaste": 1
+  }
+}

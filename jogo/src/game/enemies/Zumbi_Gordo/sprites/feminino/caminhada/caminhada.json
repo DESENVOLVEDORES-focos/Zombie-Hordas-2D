@@ -1,0 +1,42 @@
+{
+  "id": "caminhada",
+  "nome": "Caminhando",
+  "modelo": "feminino",
+  "arquivo": "caminhada.png",
+  "quadros": 8,
+  "largura": 160,
+  "altura": 160,
+  "pivo": [
+    80,
+    80
+  ],
+  "fps": 8,
+  "loop": true,
+  "duracaoDeCadaQuadroMs": [
+    125,
+    113,
+    175,
+    125,
+    125,
+    113,
+    175,
+    125
+  ],
+  "ordemDosQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "aparencia": {
+    "modelo": "feminino",
+    "camisa": "azul_acinzentado",
+    "calca": "jeans_escuro",
+    "tom": 0,
+    "desgaste": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "dano",
+  "nome": "Recebendo dano",
+  "modelo": "feminino",
+  "arquivo": "dano.png",
+  "quadros": 6,
+  "largura": 160,
+  "altura": 160,
+  "pivo": [
+    80,
+    80
+  ],
+  "fps": 12,
+  "loop": false,
+  "duracaoDeCadaQuadroMs": [
+    58,
+    83,
+    100,
+    108,
+    117,
+    125
+  ],
+  "ordemDosQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "aparencia": {
+    "modelo": "feminino",
+    "camisa": "azul_acinzentado",
+    "calca": "jeans_escuro",
+    "tom": 0,
+    "desgaste": 1
+  }
+}

@@ -1,0 +1,107 @@
+/* Visualizador de Animações — Zumbi Gordo (estilos isolados com prefixo .zg-) */
+
+.zg-body { margin: 0; background: #1d1f22; }
+
+.zg-app {
+  --zg-bg: #1f2124;
+  --zg-painel: #2a2d31;
+  --zg-borda: #3b3f45;
+  --zg-texto: #e6e8ea;
+  --zg-suave: #9aa1a8;
+  --zg-acento: #9cc47a;
+  min-height: 100vh;
+  background: var(--zg-bg);
+  color: var(--zg-texto);
+  font: 14px/1.4 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  box-sizing: border-box;
+  padding: 18px 20px 28px;
+}
+.zg-app *, .zg-app *::before, .zg-app *::after { box-sizing: border-box; }
+
+.zg-topo { text-align: center; margin-bottom: 16px; }
+.zg-topo h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: 0.2px; }
+.zg-topo p { margin: 4px 0 0; color: var(--zg-suave); font-size: 13px; }
+
+.zg-corpo {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr) 300px;
+  gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+  align-items: start;
+}
+@media (max-width: 1100px) {
+  .zg-corpo { grid-template-columns: minmax(0, 1fr); }
+  .zg-palco { order: -1; }
+}
+
+.zg-painel {
+  background: var(--zg-painel);
+  border: 1px solid var(--zg-borda);
+  border-radius: 12px;
+  padding: 14px;
+}
+.zg-painel section + section { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--zg-borda); }
+.zg-painel h2 { margin: 0 0 10px; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--zg-suave); font-weight: 600; }
+.zg-painel h2 small { text-transform: none; letter-spacing: 0; color: var(--zg-texto); font-size: 12px; margin-left: 6px; font-weight: 500; }
+
+.zg-app button {
+  font: inherit; color: inherit; cursor: pointer;
+  background: #363a40; border: 1px solid #484d54; border-radius: 8px;
+  padding: 7px 12px; transition: background 0.12s, border-color 0.12s, transform 0.05s;
+}
+.zg-app button:hover { background: #40454c; }
+.zg-app button:active { transform: translateY(1px); }
+.zg-app button:focus-visible, .zg-app input:focus-visible { outline: 2px solid var(--zg-acento); outline-offset: 2px; }
+.zg-app button.ativo, .zg-app button.zg-destaque { background: #4d6b3a; border-color: var(--zg-acento); color: #fff; }
+
+.zg-grupo { margin: 12px 0 6px; font-size: 11px; color: var(--zg-suave); text-transform: uppercase; letter-spacing: 0.8px; }
+.zg-grupo:first-child { margin-top: 0; }
+.zg-anim { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 5px; text-align: left; }
+.zg-anim code { font-size: 10.5px; color: var(--zg-suave); font-family: ui-monospace, Menlo, Consolas, monospace; white-space: nowrap; }
+.zg-anim.ativo code { color: #d3ecc0; }
+
+.zg-seg { display: flex; gap: 0; }
+.zg-seg button { flex: 1; border-radius: 0; padding: 7px 6px; }
+.zg-seg button:first-child { border-radius: 8px 0 0 8px; }
+.zg-seg button:last-child { border-radius: 0 8px 8px 0; }
+.zg-seg button + button { margin-left: -1px; }
+.zg-rotulo { font-size: 12px; color: var(--zg-suave); margin: 10px 0 5px; }
+.zg-rotulo:first-of-type { margin-top: 0; }
+.zg-largo { width: 100%; margin-top: 14px; }
+
+.zg-cores { display: grid; grid-template-columns: repeat(auto-fill, minmax(34px, 1fr)); gap: 7px; }
+.zg-app .zg-cor {
+  aspect-ratio: 1; padding: 0; border-radius: 8px; border: 2px solid rgba(0, 0, 0, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+.zg-app .zg-cor:hover { transform: scale(1.08); }
+.zg-app .zg-cor.ativo { border-color: #fff; box-shadow: 0 0 0 2px var(--zg-acento); }
+
+.zg-palco { display: flex; flex-direction: column; align-items: center; gap: 12px; min-width: 0; }
+.zg-canvas-wrap {
+  width: 100%; max-width: 680px; aspect-ratio: 1;
+  border: 1px solid var(--zg-borda); border-radius: 14px; overflow: hidden; background: #3c3f44;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+.zg-canvas-wrap canvas { display: block; width: 100%; height: 100%; }
+
+.zg-fases { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; min-height: 30px; max-width: 680px; }
+.zg-chip { padding: 4px 10px; border-radius: 999px; background: #2d3035; border: 1px solid var(--zg-borda); color: var(--zg-suave); font-size: 12.5px; }
+.zg-chip.ativo { background: #4d6b3a; color: #fff; border-color: var(--zg-acento); }
+.zg-seta { color: var(--zg-suave); }
+.zg-dica { color: var(--zg-suave); font-size: 12.5px; text-align: center; }
+
+.zg-transporte { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.zg-linha { display: block; width: 100%; margin-bottom: 12px; }
+.zg-linha span { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--zg-suave); margin-bottom: 5px; }
+.zg-linha b { color: var(--zg-texto); font-weight: 600; }
+.zg-linha input[type='range'] { width: 100%; accent-color: var(--zg-acento); }
+.zg-velocidade { max-width: 420px; margin-bottom: 0; }
+
+.zg-check { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; color: var(--zg-texto); cursor: pointer; }
+.zg-check input { accent-color: var(--zg-acento); width: 16px; height: 16px; }
+
+.zg-info { text-align: center; font-size: 13px; color: var(--zg-suave); min-height: 62px; }
+.zg-info b { color: var(--zg-texto); }
+.zg-info code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11.5px; background: #2d3035; padding: 1px 6px; border-radius: 5px; margin-left: 4px; }

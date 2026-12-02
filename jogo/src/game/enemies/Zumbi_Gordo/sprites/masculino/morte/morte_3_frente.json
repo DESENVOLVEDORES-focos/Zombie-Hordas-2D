@@ -1,0 +1,50 @@
+{
+  "id": "morte_3_frente",
+  "nome": "Morrendo 3 — queda para a frente",
+  "modelo": "masculino",
+  "arquivo": "morte_3_frente.png",
+  "quadros": 12,
+  "largura": 160,
+  "altura": 160,
+  "pivo": [
+    80,
+    80
+  ],
+  "fps": 10,
+  "loop": false,
+  "duracaoDeCadaQuadroMs": [
+    100,
+    100,
+    120,
+    100,
+    90,
+    80,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180
+  ],
+  "ordemDosQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "aparencia": {
+    "modelo": "masculino",
+    "camisa": "azul_acinzentado",
+    "calca": "jeans_escuro",
+    "tom": 0,
+    "desgaste": 1
+  }
+}
