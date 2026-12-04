@@ -1,0 +1,33 @@
+{
+  "id": "morte_2a",
+  "nome": "Morrendo 2A — queda para a esquerda",
+  "sexo": "masculino",
+  "quadros": 8,
+  "ordemQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fps": 11,
+  "duracaoQuadroSegundos": 0.09090909090909091,
+  "loop": false,
+  "quadroImpacto": null,
+  "larguraQuadroPx": 245,
+  "alturaQuadroPx": 245,
+  "pixelsPorUnidade": 2.5,
+  "pivo": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "orientacao": "frente do personagem aponta para a direita (+x); vista de cima",
+  "arquivos": [
+    "spritesheet_arte.png",
+    "mascara_camisa.png",
+    "mascara_calca.png"
+  ]
+}

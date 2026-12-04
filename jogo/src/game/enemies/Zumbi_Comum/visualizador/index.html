@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visualizador de Animações — Zumbi Comum</title>
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      html, body { margin: 0; background: #17191c; }
+    </style>
+  </head>
+  <body>
+    <!-- A interface é montada por visualizador.js dentro deste elemento -->
+    <div id="visualizador"></div>
+
+    <script type="module">
+      import { montarVisualizador } from './visualizador.js';
+      montarVisualizador(document.getElementById('visualizador'));
+    </script>
+  </body>
+</html>

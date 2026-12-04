@@ -1,0 +1,31 @@
+{
+  "id": "ataque",
+  "nome": "Atacando",
+  "sexo": "masculino",
+  "quadros": 6,
+  "ordemQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "fps": 12,
+  "duracaoQuadroSegundos": 0.08333333333333333,
+  "loop": false,
+  "quadroImpacto": 3,
+  "larguraQuadroPx": 210,
+  "alturaQuadroPx": 210,
+  "pixelsPorUnidade": 2.5,
+  "pivo": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "orientacao": "frente do personagem aponta para a direita (+x); vista de cima",
+  "arquivos": [
+    "spritesheet_arte.png",
+    "mascara_camisa.png",
+    "mascara_calca.png"
+  ]
+}

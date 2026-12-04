@@ -1,0 +1,33 @@
+{
+  "id": "caminhada",
+  "nome": "Caminhando",
+  "sexo": "feminino",
+  "quadros": 8,
+  "ordemQuadros": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fps": 8,
+  "duracaoQuadroSegundos": 0.125,
+  "loop": true,
+  "quadroImpacto": null,
+  "larguraQuadroPx": 210,
+  "alturaQuadroPx": 210,
+  "pixelsPorUnidade": 2.5,
+  "pivo": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "orientacao": "frente do personagem aponta para a direita (+x); vista de cima",
+  "arquivos": [
+    "spritesheet_arte.png",
+    "mascara_camisa.png",
+    "mascara_calca.png"
+  ]
+}
